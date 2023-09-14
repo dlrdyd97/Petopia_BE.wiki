@@ -19,6 +19,8 @@
 <details>
   <summary><b>MapDTO.java</b></summary>
 ```
-여기에 코드 넣기
+function test() {
+  console.log("notice the blank line before this function?");
+}
 ```
 </details>
