@@ -36,7 +36,7 @@
   <summary><b>MapDTO.java</b></summary>
 <div markdown="1">
 
-```
+```java
 @Getter
 @Setter
 @Entity
@@ -149,7 +149,7 @@ public class MapDTO {
   <summary><b>MapRepository.java</b></summary>
 <div markdown="1">     
   
-```
+```java
 public interface MapRepository extends JpaRepository<MapDTO, Long> {
 
 	public Optional<MapDTO> findByLatAndLng(Double lat, Double lng);
@@ -165,7 +165,7 @@ public interface MapRepository extends JpaRepository<MapDTO, Long> {
   <summary><b>MapService.java</b></summary>
 <div markdown="1">     
   
-```
+```java
 public interface MapService {
 
 	public List<MapDTO> getmaplist();
@@ -185,7 +185,7 @@ public interface MapService {
   <summary><b>MapServiceImpl.java</b></summary>
 <div markdown="1">     
   
-```
+```java
 @Service
 public class MapServiceImpl implements MapService {
 
@@ -235,7 +235,7 @@ public class MapServiceImpl implements MapService {
   <summary><b>MapController.java</b></summary>
 <div markdown="1">     
   
-```
+```java
 @RestController
 public class MapController {
 
