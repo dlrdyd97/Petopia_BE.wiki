@@ -31,7 +31,7 @@ function test() {
   <summary><b>MapRepository.java</b></summary>
 <div markdown="1">     
   
-```
+```java
 function test() {
   console.log("notice the blank line before this function?");
 }
