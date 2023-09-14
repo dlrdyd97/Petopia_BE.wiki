@@ -7,7 +7,7 @@
 
 ## 📷 사진
 <details>
-  <summary>이미지</summary>
+  <summary><b>이미지</b></summary>
 <div>
 <img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/e7e28a32-0422-46c3-b9ab-66a361041a01">
 </div>
