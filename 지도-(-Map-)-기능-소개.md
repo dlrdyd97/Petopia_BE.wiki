@@ -27,6 +27,7 @@ function test() {
   console.log("notice the blank line before this function?");
 }
 ```
+</div>
 
 <details>
   <summary><b>MapRepository.java</b></summary>
