@@ -19,6 +19,8 @@
 <details>
   <summary><b>MapDTO.java</b></summary>
 <div markdown="1">
+
+<div class="highlight highlight-source-java notranslate position-relative overflow-auto" >
 ```java
 function test() {
   console.log("notice the blank line before this function?");
@@ -27,10 +29,9 @@ function test() {
 </div>
 </details>
 
-<div class="highlight highlight-source-java notranslate position-relative overflow-auto" >
+
 ```
 function test() {
   console.log("notice the blank line before this function?");
 }
 ```
-</div>
