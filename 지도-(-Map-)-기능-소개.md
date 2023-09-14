@@ -27,9 +27,10 @@ function test() {
 </div>
 </details>
 
-
+<div class="highlight highlight-source-java notranslate position-relative overflow-auto" >
 ```
 function test() {
   console.log("notice the blank line before this function?");
 }
 ```
+</div>
