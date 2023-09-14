@@ -11,11 +11,7 @@
 ![지도 - 3](https://github.com/dlrdyd97/Petopia_BE/assets/121559376/30b21c28-5370-4075-b919-097263c0f40b)
 <details>
   <summary>이미지</summary>
-<div>
-    <ul>
-<li><img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/e7e28a32-0422-46c3-b9ab-66a361041a01"></li>
-<li><img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/03f84bb2-69bd-48e3-bebc-f2524e96eb82"></li>
-<li><img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/30b21c28-5370-4075-b919-097263c0f40b"></li>
-    </ul>
-  </div>
+<img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/e7e28a32-0422-46c3-b9ab-66a361041a01">
+<img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/03f84bb2-69bd-48e3-bebc-f2524e96eb82">
+<img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/30b21c28-5370-4075-b919-097263c0f40b">
 </details>
