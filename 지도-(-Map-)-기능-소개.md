@@ -9,21 +9,24 @@
 
 ## 📷 사진
 <details>
-  <summary><b>지도 1</b></summary>
+  <summary><b>지도 1( 마커 , 인포윈도우 )</b></summary>
 <div>
 <img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/71a347b8-6878-4715-ab12-032e250c31b6">
 </div>
 </details>
 <details>
-  <summary><b>지도 2</b></summary>
+  <summary><b>지도 2( 클러스터러 )</b></summary>
 <div>
 <img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/03f84bb2-69bd-48e3-bebc-f2524e96eb82">
 </div>
 </details>
 <details>
-  <summary><b>지도 3</b></summary>
+  <summary><b>지도 3( 지역 선택 )</b></summary>
 <div>
 <img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/30b21c28-5370-4075-b919-097263c0f40b">
+</div>
+<div>
+<img src="https://github.com/dlrdyd97/Petopia_BE/assets/121559376/0f8b3459-c866-40d1-b1ba-d25cd6169ac1">
 </div>
 </details>
 
