@@ -18,8 +18,6 @@
 ## 💻 코드
 <details>
   <summary><b>MapDTO.java</b></summary>
-<div markdown="1">
-
 
 </details>
 
