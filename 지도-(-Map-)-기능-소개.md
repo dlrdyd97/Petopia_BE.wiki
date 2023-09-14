@@ -19,13 +19,12 @@
 <details>
   <summary><b>MapDTO.java</b></summary>
 <div markdown="1">
+</details>
 ```
 function test() {
   console.log("notice the blank line before this function?");
 }
 ```
-</div>
-</details>
 
 
 
