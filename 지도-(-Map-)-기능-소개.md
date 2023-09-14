@@ -21,8 +21,107 @@
 <div markdown="1">
 
 ```
-function test() {
-  console.log("notice the blank line before this function?");
+@Getter
+@Setter
+@Entity
+@Table(name = "place_info")
+public class MapDTO {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(name = "facility_name")
+    private String facility_name;
+
+    @Column(name = "category1")
+    private String category1;
+
+    @Column(name = "category2")
+    private String category2;
+
+    @Column(name = "category3")
+    private String category3;
+
+    @Column(name = "city_name")
+    private String city_name;
+
+    @Column(name = "county_name")
+    private String county_name;
+
+    @Column(name = "town_name")
+    private String town_name;
+
+    @Column(name = "village_name")
+    private String village_name;
+
+    @Column(name = "address_number")
+    private String address_number;
+
+    @Column(name = "road_name")
+    private String road_name;
+
+    @Column(name = "building_number")
+    private String building_number;
+
+    @Column(name = "lat")
+    private Double lat;
+
+    @Column(name = "lng")
+    private Double lng;
+
+    @Column(name = "postal_code")
+    private Integer postal_code;
+
+    @Column(name = "road_address")
+    private String road_address;
+
+    @Column(name = "lot_address")
+    private String lot_address;
+
+    @Column(name = "phone_number")
+    private String phone_number;
+
+    @Column(name = "homepage")
+    private String homepage;
+
+    @Column(name = "holiday")
+    private String holiday;
+
+    @Column(name = "operation_time")
+    private String operation_time;
+
+    @Column(name = "parking_info")
+    private String parking_info;
+
+    @Column(name = "admission_price_info")
+    private String admission_price_info;
+
+    @Column(name = "pet_companion_info")
+    private String pet_companion_info;
+
+    @Column(name = "pet_only_info")
+    private String pet_only_info;
+
+    @Column(name = "animal_size_info")
+    private String animal_size_info;
+
+    @Column(name = "pet_restriction_info")
+    private String pet_restriction_info;
+
+    @Column(name = "indoor_facility_info")
+    private String indoor_facility_info;
+
+    @Column(name = "outdoor_facility_info")
+    private String outdoor_facility_info;
+
+    @Column(name = "place_description")
+    private String place_description;
+
+    @Column(name = "pet_companion_additional_fee")
+    private String pet_companion_additional_fee;
+
+    @Column(name = "last_updated_date")
+    private String last_updated_date;
 }
 ```
 
@@ -34,16 +133,123 @@ function test() {
   <summary><b>MapRepository.java</b></summary>
 <div markdown="1">     
   
-```java
-public class MapDTO {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+```
+public interface MapRepository extends JpaRepository<MapDTO, Long> {
+
+	public Optional<MapDTO> findByLatAndLng(Double lat, Double lng);
+	
 }
 ```
 
 </div>
 </details>
+
+
+<details>
+  <summary><b>MapService.java</b></summary>
+<div markdown="1">     
+  
+```
+public interface MapService {
+
+	public List<MapDTO> getmaplist();
+
+	public MapDTO findByLatAndLng(Double lat, Double lng);
+	
+	public MapDTO findplace(Long id);
+	
+}
+```
+
+</div>
+</details>
+
+
+<details>
+  <summary><b>MapServiceImpl.java</b></summary>
+<div markdown="1">     
+  
+```
+@Service
+public class MapServiceImpl implements MapService {
+
+	private MapRepository mapRepository;
+
+	public MapServiceImpl(MapRepository mapRepository) {
+		this.mapRepository = mapRepository;
+	}
+
+	// 전체 장소데이터 불러오기
+	@Override
+	public List<MapDTO> getmaplist() {
+		return mapRepository.findAll();
+	}
+	
+
+	// 위도 경도가 일치하는 장소 찾기
+	@Override
+	public MapDTO findByLatAndLng(Double lat, Double lng) {
+		MapDTO mapDTO=new MapDTO();
+		Optional<MapDTO> dto = mapRepository.findByLatAndLng(lat, lng);
+		if (dto.isPresent()) {
+			mapDTO=dto.get();
+		}
+		return mapDTO;
+	}
+	
+	// id값을 가지고 장소 찾기
+	@Override
+	public MapDTO findplace(Long id) {
+		MapDTO mapDTO=new MapDTO();
+		Optional<MapDTO> dto = mapRepository.findById(id);
+		if (dto.isPresent()) {
+			mapDTO=dto.get();
+		}
+		return mapDTO;
+	}
+
+}
+```
+
+</div>
+</details>
+
+
+<details>
+  <summary><b>MapController.java</b></summary>
+<div markdown="1">     
+  
+```
+@RestController
+public class MapController {
+
+	private MapServiceImpl mapServiceImpl;
+
+	public MapController(MapServiceImpl mapServiceImpl) {
+		this.mapServiceImpl = mapServiceImpl;
+	}
+
+	@RequestMapping("/maplist")
+	public List<MapDTO> mapServiceList() {
+		return mapServiceImpl.getmaplist();
+	}
+//
+//	@RequestMapping("/getplace")
+//	public MapDTO mapPlace(@RequestParam("lat") double lat, @RequestParam("lng") double lng) {
+//		return mapServiceImpl.findByLatAndLng(lat, lng);
+//	}
+	
+	@RequestMapping("/getplace")
+	public MapDTO mapPlace(@RequestParam("id") Long id) {
+		return mapServiceImpl.findplace(id);
+	}
+
+}
+```
+
+</div>
+</details>
+
 
 
 
