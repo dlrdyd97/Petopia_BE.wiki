@@ -18,12 +18,13 @@
 ## 💻 코드
 <details>
   <summary><b>MapDTO.java</b></summary>
-
-</details>
-
-
+<div markdown="1">
 ```
 function test() {
   console.log("notice the blank line before this function?");
 }
 ```
+</details>
+
+
+
